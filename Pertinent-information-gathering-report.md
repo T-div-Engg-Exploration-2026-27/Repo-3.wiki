@@ -86,3 +86,6 @@ Different types of grass-cutting systems are available in market for maintaining
 
 [5]“Centimeter-scale lawn mower positioning without GPS RTK,” Arduino Blog, 2022.
 
+[![alt](url)](https://projects.arduinocontent.cc/cover-images/720adcbf-6186-4930-80de-276532595893.blob)
+   Fig. 1. Arduino-based autonomous lawn mower. [1]
+
