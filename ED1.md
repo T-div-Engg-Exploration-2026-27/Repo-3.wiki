@@ -11,4 +11,7 @@
 |will it be able to support components ?|yes it will be made to support other components |-|yes |-|
 |what will be the weight of the machine?| it will be nearly 2-3 kgs |-|-|yes|
 |what will you implement to make it durable?|by using a high quality fitted machine |yes |-|-|
-|
+|what will you implement to make it support components ?|by using a shock resistance material |yes |-|-|
+|time duration of warranty ?|2-3 max|-|-|yes|
+|what microcontroller will be used ?|esp32 or arduino uno |-|-|yes |
+|how will obstacles be dete
