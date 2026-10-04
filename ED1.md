@@ -12,12 +12,24 @@
 |what will be the weight of the machine?| it will be nearly 2-3 kgs |-|-|yes|
 |what will you implement to make it durable?|by using a high quality fitted machine |yes |-|-|
 |what will you implement to make it support components ?|by using a shock resistance material |yes |-|-|
-|time duration of warranty ?|2-3 max|-|-|yes|
+|time duration of warranty ?|2-3 year max|-|-|yes|
 |what microcontroller will be used ?|esp32 or arduino uno |-|-|yes |
 |how will obstacles be detected?|by using HCSR04 ultrasonic sensor |-|-|yes|
 |what is its range ?| its range is limited to 13 feet|-|-|yes|
 |what is the function of the microcontroller?|it will process the inputs and control motors|-|yes |-|
 |drawback of using arduino UNO ?| low current outputs about 20mA hence additional motor will be added |-|-|yes |
 |will it be solar controlled ?|we could implement that to provide power and supply it to components|yes | yes |-|
-|battery capacity of solar would be ?| 
+|what will be the power supply ?| a rechargeable battery with capacity 12v 7ah |-|-|yes|
+|how will it move ?| drive wheels through an L298N motor controller |-|yes|
+|what is function of L298N motor ?|drive wheels forward and change direction|-|yes |-|
+|on what will the speed depend on ?| speed will depend on battery power| yes |-|-|
+|will it enable automatic movement ?| yes it will enable automatic movement|yes|-|-|
+|will it be economically feasible ?|yes we will keep it economical |yes |-|-|
+|how will it be economically feasible ?| we will use make it low maintenance and use low cost components| -|yes|yes |
+|where will it collect grass ?| it will collect grass in a removable container |-|yes|-|
+
+
+**PROBLEM DEFINITION **
+
+1.
 
