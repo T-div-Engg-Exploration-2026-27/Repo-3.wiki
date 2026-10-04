@@ -1,0 +1,14 @@
+|**Questions**|**Answers**|**Objective**|**Function**|**Constraint**|
+|-------------|-----------|-------------|------------|--------------|
+|What is the purpose of the machine ?|To automatically cut the grass and reduce manual effort |yes |yes |-|
+|what will be the estimated budget ?| affordable under 5000 rupees|-|-|yes |
+|how will it cut the grass ?| with the help of cutting mechanism present|-|yes|-|
+|will it be kids safe ?|yes it will be safely mounted|-|-|yes|
+|make the operation easy.|yes the machine will be easy to operate|yes |-|-|
+|how will it operate ?|it will start and operate automatically|-|yes|-|
+|how will it start and off ?| it will have a manual switch |-|-|yes|
+|will it be portable ?|yes it will be made portable |yes|-|-|
+|will it be able to support components ?|yes it will be made to support other components |-|yes |-|
+|what will be the weight of the machine?| it will be nearly 2-3 kgs |-|-|yes|
+|what will you implement to make it durable?|by using a high quality fitted machine |yes |-|-|
+|
