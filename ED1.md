@@ -31,5 +31,16 @@
 
 **PROBLEM DEFINITION **
 
-1.
+
+1-  To design and develop an automatic grass-cutting machine that reduces human interaction,  easy to operate and economically feasiable , enables automatic movement, avoids obstacles, is portable and durable, and allows adjustment according to the required grass length.
+
+    2- To design and develop an automatic grass-cutting machine that reduces human interaction, enables automatic movement, provides simple and easy operation, ensures portability and durability, avoids obstacles, provides adequate power, remains economical, and allows adjustment according to grass length.
+
+The machine should automatically operate the cutting mechanism, start and stop as required, support its components, detect obstacles, process sensor inputs and control the motors, supply electrical power to the components, drive the wheels forward and change direction, and adjust the cutting height.           
+
+3-To design and develop an automatic grass-cutting machine that reduces human interaction, enables automatic movement, provides simple and easy operation, ensures portability and durability, avoids obstacles, provides adequate power, remains economical, and allows adjustment according to grass length.
+
+The machine should automatically operate the cutting mechanism, start and stop as required, support its components, detect obstacles, process sensor inputs and control the motors, supply electrical power to the components, drive the wheels forward and change direction, and adjust the cutting height.
+
+The design should use affordable components, have the cutting mechanism safely mounted, allow manual start/stop, use a manual switch, maintain a weight of approximately 2–3 kg, have an expected service life of about 2–3 years, work within the limited range of the HC-SR04 ultrasonic sensor, operate within the Arduino UNO limit of 14 digital I/O pins and 6 analog input pins, use a 12 V, 7 Ah battery, have motor speed dependent on battery power, use low-cost components, and provide an adjustable cutting-height range of approximately 20–50 mm.
 
