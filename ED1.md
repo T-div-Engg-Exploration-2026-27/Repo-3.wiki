@@ -14,4 +14,10 @@
 |what will you implement to make it support components ?|by using a shock resistance material |yes |-|-|
 |time duration of warranty ?|2-3 max|-|-|yes|
 |what microcontroller will be used ?|esp32 or arduino uno |-|-|yes |
-|how will obstacles be dete
+|how will obstacles be detected?|by using HCSR04 ultrasonic sensor |-|-|yes|
+|what is its range ?| its range is limited to 13 feet|-|-|yes|
+|what is the function of the microcontroller?|it will process the inputs and control motors|-|yes |-|
+|drawback of using arduino UNO ?| low current outputs about 20mA hence additional motor will be added |-|-|yes |
+|will it be solar controlled ?|we could implement that to provide power and supply it to components|yes | yes |-|
+|battery capacity of solar would be ?| 
+
