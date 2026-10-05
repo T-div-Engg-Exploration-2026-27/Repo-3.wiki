@@ -173,3 +173,6 @@ Fig. 9. Prototype of an automated lawn mower with ultrasonic sensors. [3]
 
 [3]“Design and Fabrication of an Automated Lawn Mower,” University of Benin Repository, 2025.
 
+
+
+
