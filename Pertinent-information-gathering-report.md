@@ -47,8 +47,6 @@ Different types of grass-cutting systems are available in market for maintaining
 |Charging Circuit|Manages electrical charging of the battery from the power source.|
 |Emergency Stop Switch|Allows the electrical system to be stopped quickly when required.|
 
-**Links **
-
 
 
 ## Components and Sub-components Required
@@ -90,7 +88,88 @@ Different types of grass-cutting systems are available in market for maintaining
 
 [5]“Centimeter-scale lawn mower positioning without GPS RTK,” Arduino Blog, 2022.
 
-https://projects.arduinocontent.cc/cover-images/720adcbf-6186-4930-80de-276532595893.blob
 
-   Fig. 1. Arduino-based autonomous lawn mower. [1]
+
+
+<img width="320" height="240" alt="page4_image1" src="https://github.com/user-attachments/assets/cbe57211-aa0d-4e5e-b743-a38872b35020" />
+
+Fig. 1. Arduino-based autonomous lawn mower. [1]
+
+
+
+<img width="320" height="241" alt="page4_image2" src="https://github.com/user-attachments/assets/83da8555-4d2e-4f24-b510-7410ce59c515" />
+
+Fig. 2. Solar-powered grass cutter robot with obstacle avoidance. [3]
+
+
+
+
+<img width="320" height="304" alt="page5_image1" src="https://github.com/user-attachments/assets/f7333494-7647-4501-b5bb-197f7437b59e" />
+
+Fig. 3. Smart and self-controlled solar grass cutter. [4]
+
+
+
+
+<img width="320" height="157" alt="page5_image2" src="https://github.com/user-attachments/assets/9ce2aad1-5d8a-47c5-8329-58cadf54f32c" />
+
+Fig. 4. Advanced autonomous robotic lawn mower. [5]
+
+
+
+
+## Observations from Market, Online Sources and Labs
+
+ **1 – Arduino UNO Controller :**
+ Arduino UNO is commonly used as the main controller in small robotics and automation projects. It can receive information from sensors and control other components such as motor drivers. Existing obstacle-avoiding robot projects demonstrate the use of Arduino UNO as the controller. [1]
+
+
+<img width="320" height="240" alt="page6_image1" src="https://github.com/user-attachments/assets/01173355-6536-493f-81bf-81891a073859" />
+
+Fig. 5. Arduino UNO used as the controller in an autonomous robot. [1]
+
+
+**2 – HC-SR04 Ultrasonic Sensor :**
+ The HC-SR04 ultrasonic sensor is commonly used for obstacle detection in autonomous robots. It measures the distance between the robot and an obstacle, allowing the controller to decide whether the robot should continue moving or change direction. [2]
+
+
+<img width="320" height="295" alt="page6_image2" src="https://github.com/user-attachments/assets/ac29da84-136e-4753-9294-91fd0afdbb8c" />
+
+Fig. 6. HC-SR04 ultrasonic sensor used for obstacle detection. [2]
+
+
+**3 – L298N Motor Driver and DC Geared Motors :**
+The L298N motor driver is used between the Arduino and DC motors to control the movement of a robot. Existing projects commonly combine an L298N driver with geared DC motors and an Arduino UNO. [2]
+
+
+<img width="255" height="320" alt="page7_image1" src="https://github.com/user-attachments/assets/f58c27c4-1752-4a12-b964-ac2a03abd9ab" />
+
+Fig. 7. L298N motor driver and DC motors used in a robotic system. [3]
+
+
+**4 – Autonomous Robotic Mower :**
+ Existing autonomous mower projects use sensors to detect obstacles and automatically control the movement of the mower. An Arduino-based automower project uses ultrasonic sensors, an L298N motor driver and DC motors as part of its system. [1]
+
+
+<img width="320" height="240" alt="page7_image2" src="https://github.com/user-attachments/assets/4ee3d872-3308-4c1c-9f39-522d4ad7cc3e" />
+
+Fig. 8. Autonomous robotic mower using sensors and automatic movement. [1]
+
+
+**5 – Prototype of an Automated Lawn Mower : **
+A recent automated lawn-mower project shows the practical arrangement of ultrasonic sensors, an Arduino UNO, motor driver and a wheeled chassis. This gives a useful idea about the physical arrangement of components for the proposed project. [3]
+
+
+<img width="320" height="115" alt="page8_image1" src="https://github.com/user-attachments/assets/9969cb31-bf53-4a50-bbfc-e278d0cd580e" />
+
+Fig. 9. Prototype of an automated lawn mower with ultrasonic sensors. [3]
+
+
+### References
+
+[1] M. Marcel, “Automower v1,” Arduino Project Hub, Aug. 26, 2022.
+
+[2] S. Harsha Mallavarapu, “Obstacle Avoiding Robot,” Arduino Project Hub, Mar. 21, 2020.
+
+[3]“Design and Fabrication of an Automated Lawn Mower,” University of Benin Repository, 2025.
 
