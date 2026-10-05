@@ -26,8 +26,8 @@ Different types of grass-cutting systems are available in market for maintaining
 
 ## INFORMATION COLLECTED BY VARIOUS SOURCES 
 
-|Components or parts used |Mechanism/working principle identified| Links|
-|-------------------------|--------------------------------------|------|
+|Components or parts used |Mechanism/working principle identified|
+|-------------------------|--------------------------------------|
 |Electronics/ Mechanical|. | .|
 |Arduino UNO|Acts as the main controller and processes sensor information|
 |Ultrasonic Sensor  HC-SR04|Sends ultrasonic waves and uses the returning echo to detect the distance of an obstacle|
@@ -46,6 +46,10 @@ Different types of grass-cutting systems are available in market for maintaining
 |L298N Motor Driver|Controls the direction and speed of DC motors.|
 |Charging Circuit|Manages electrical charging of the battery from the power source.|
 |Emergency Stop Switch|Allows the electrical system to be stopped quickly when required.|
+
+**Links **
+
+
 
 ## Components and Sub-components Required
 *  DC Geared Motors
