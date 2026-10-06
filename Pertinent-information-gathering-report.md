@@ -175,4 +175,18 @@ Fig. 9. Prototype of an automated lawn mower with ultrasonic sensors. [3]
 
 
 
+## Cost Estimation 
 
+|Component| Quantity |Approx. Total (₹)|
+|---------|----------|-----------------|
+|Arduino UNO R3|1|500|
+|HC-SR04 Ultrasonic Sensor | 1 | 100|
+|DC Geared Motors|2|300|
+|L298N Motor Driver| 1 | 200|
+|Wheels| 2 |140|
+|Cutting Blade|1 |150 |
+|Frame|1|400|
+|Rechargeable Battery|1|750|
+|Power Switch|1|50|
+|Connecting wires|1 set | 100|
+|Battery holder | 1 |50|
