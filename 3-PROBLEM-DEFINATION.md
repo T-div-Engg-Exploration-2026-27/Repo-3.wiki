@@ -1,3 +1,8 @@
+# NEED STATEMENT 
+
+## QUESTION AND ANSWER
+
+
 |**Questions**|**Answers**|**Objective**|**Function**|**Constraint**|
 |-------------|-----------|-------------|------------|--------------|
 |What is the purpose of the machine ?|To automatically cut the grass and reduce manual effort |yes |yes |-|
@@ -29,14 +34,59 @@
 |where will it collect grass ?| it will collect grass in a removable container |-|yes|-|
 
 
-**PROBLEM DEFINITION **
-1. To design and develop an automatic grass-cutting machine that reduces human interaction,  easy to operate and economically feasiable , enables automatic movement, avoids obstacles, is portable and durable, and allows adjustment according to the required grass length. 
+## IDENTIFYING CLIENTS OBJECTIVES
 
- 2.To design and develop an automatic grass-cutting machine that reduces human interaction, enables automatic movement, provides simple and easy operation, ensures portability and durability, avoids obstacles, provides adequate power, remains economical, and allows adjustment according to grass length.
+1.  Reduce the manual effort required for grass cutting.
+2. Automatically cut grass with minimum human 
+3. intervention.
+4. Move the grass cutter automatically over the lawn.
+5. Detect obstacles and avoid collisions.
+6. Make the grass cutter easy to operate using a simple ON/OFF switch.
+7. Provide a rechargeable power source for the system.
+8. Make the grass cutter lightweight and portable.
+9. Provide adjustable cutting height according to the grass condition.
+10. Make the grass cutter affordable and easy to maintain.
+11. Provide a safe and durable cutting system
 
-The machine should automatically operate the cutting mechanism, start and stop as required, support its components, detect obstacles, process sensor inputs and control the motors, supply electrical power to the components, drive the wheels forward and change direction, and adjust the cutting height.          
 
-3.To design and develop an automatic grass-cutting machine that reduces human interaction, enables automatic movement, provides simple and easy operation, ensures portability and durability, avoids obstacles, provides adequate power, remains economical, and allows adjustment according to grass length.
+## PROBLEM DEFINITION VERSION 1.1
+To design and develop an automatic grass-cutting machine that reduces human interaction,  easy to operate and economically feasiable , enables automatic movement, avoids obstacles, is portable and durable, and allows adjustment according to the required grass length. 
+
+
+## ESTABLISH FUNCTIONS 
+1. Start and stop the grass cutter.
+2. Detect obstacles in the path
+3. Process sensor information using Arduino UNO.
+4. Control motor operation using the motor driver.
+5. Move the grass cutter using geared DC motors and wheels.
+6. Change direction when an obstacle is detected.
+7. Rotate the cutting mechanism to cut grass.
+8. Adjust the cutting height according to requirement.
+9. Support and protect the components using the chassis/frame.
+10. Supply power to the complete system.
+
+
+## PROBLEM DEFINITION VERSION 1.2
+To design and develop an automatic grass-cutting machine that reduces human interaction, enables automatic movement, provides simple and easy operation, ensures portability and durability, avoids obstacles, provides adequate power, remains economical, and allows adjustment according to grass length.
+
+The machine should automatically operate the cutting mechanism, start and stop as required, support its components, detect obstacles, process sensor inputs and control the motors, supply electrical power to the components, drive the wheels forward and change direction, and adjust the cutting height.   
+
+       
+## IDENTIFY CONSTRAINTS
+1. Arduino UNO is limited to 14 digital I/O pins and 6 analog input pins.
+2. The HC-SR04 has a limited obstacle-detection range.
+3. The system uses a 12 V, 7 Ah rechargeable battery.
+4. The cutting height is limited to approximately 20–50 mm.
+5. The grass cutter should remain lightweight, approximately 2–3 kg.
+6. Motor speed depends on the available battery power.
+7. The system should operate for approximately 2–3 years with proper use and maintenance.
+8. The system should use low-cost and easily available components
+9. The cutting mechanism must be securely mounted and protected for safe operation.
+10. The frame should be strong enough to support the motors, battery and cutting mechanism.
+
+
+## PROBLEM DEFINITION VERSION 1.3
+To design and develop an automatic grass-cutting machine that reduces human interaction, enables automatic movement, provides simple and easy operation, ensures portability and durability, avoids obstacles, provides adequate power, remains economical, and allows adjustment according to grass length.
 
 The machine should automatically operate the cutting mechanism, start and stop as required, support its components, detect obstacles, process sensor inputs and control the motors, supply electrical power to the components, drive the wheels forward and change direction, and adjust the cutting height.
 
