@@ -34,6 +34,12 @@
 |where will it collect grass ?| it will collect grass in a removable container |-|yes|-|
 
 
+
+
+
+
+
+
 ## IDENTIFYING CLIENTS OBJECTIVES
 
 1.  Reduce the manual effort required for grass cutting.
