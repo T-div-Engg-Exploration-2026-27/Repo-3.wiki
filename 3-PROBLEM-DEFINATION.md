@@ -62,25 +62,6 @@ the proposed automatic grass cutter should provide automatic grass cutting, easy
 ## PROBLEM DEFINITION VERSION 1.1
 To design and develop an automatic grass-cutting machine that reduces human interaction,  easy to operate and economically feasiable , enables automatic movement, avoids obstacles, is portable and durable, and allows adjustment according to the required grass length. 
 
-
-## ESTABLISH FUNCTIONS 
-1. Start and stop the grass cutter.
-2. Detect obstacles in the path
-3. Process sensor information using Arduino UNO.
-4. Control motor operation using the motor driver.
-5. Move the grass cutter using geared DC motors and wheels.
-6. Change direction when an obstacle is detected.
-7. Rotate the cutting mechanism to cut grass.
-8. Adjust the cutting height according to requirement.
-9. Support and protect the components using the chassis/frame.
-10. Supply power to the complete system.
-
-
-## PROBLEM DEFINITION VERSION 1.2
-To design and develop an automatic grass-cutting machine that reduces human interaction, enables automatic movement, provides simple and easy operation, ensures portability and durability, avoids obstacles, provides adequate power, remains economical, and allows adjustment according to grass length.
-
-The machine should automatically operate the cutting mechanism, start and stop as required, support its components, detect obstacles, process sensor inputs and control the motors, supply electrical power to the components, drive the wheels forward and change direction, and adjust the cutting height.   
-
        
 ## IDENTIFY CONSTRAINTS
 1. Arduino UNO is limited to 14 digital I/O pins and 6 analog input pins.
@@ -95,10 +76,27 @@ The machine should automatically operate the cutting mechanism, start and stop a
 10. The frame should be strong enough to support the motors, battery and cutting mechanism.
 
 
-## PROBLEM DEFINITION VERSION 1.3
+## PROBLEM DEFINITION VERSION 1.2
 To design and develop an automatic grass-cutting machine that reduces human interaction, enables automatic movement, provides simple and easy operation, ensures portability and durability, avoids obstacles, provides adequate power, remains economical, and allows adjustment according to grass length.
-
-The machine should automatically operate the cutting mechanism, start and stop as required, support its components, detect obstacles, process sensor inputs and control the motors, supply electrical power to the components, drive the wheels forward and change direction, and adjust the cutting height.
 
 The design should use affordable components, have the cutting mechanism safely mounted, allow manual start/stop, use a manual switch, maintain a weight of approximately 2–3 kg, have an expected service life of about 2–3 years, work within the limited range of the HC-SR04 ultrasonic sensor, operate within the Arduino UNO limit of 14 digital I/O pins and 6 analog input pins, use a 12 V, 7 Ah battery, have motor speed dependent on battery power, use low-cost components, and provide an adjustable cutting-height range of approximately 20–50 mm.
 
+## ESTABLISH FUNCTIONS 
+1. Start and stop the grass cutter.
+2. Detect obstacles in the path
+3. Process sensor information using Arduino UNO.
+4. Control motor operation using the motor driver.
+5. Move the grass cutter using geared DC motors and wheels.
+6. Change direction when an obstacle is detected.
+7. Rotate the cutting mechanism to cut grass.
+8. Adjust the cutting height according to requirement.
+9. Support and protect the components using the chassis/frame.
+10. Supply power to the complete system.
+
+
+## PROBLEM DEFINITION VERSION 1.3
+To design and develop an automatic grass-cutting machine that reduces human interaction, enables automatic movement, provides simple and easy operation, ensures portability and durability, avoids obstacles, provides adequate power, remains economical, and allows adjustment according to grass length.
+
+The machine should automatically operate the cutting mechanism, start and stop as required, support its components, detect obstacles, process sensor inputs and control the motors, supply electrical power to the components, drive the wheels forward and change direction, and adjust the cutting height.   
+
+The design should use affordable components, have the cutting mechanism safely mounted, allow manual start/stop, use a manual switch, maintain a weight of approximately 2–3 kg, have an expected service life of about 2–3 years, work within the limited range of the HC-SR04 ultrasonic sensor, operate within the Arduino UNO limit of 14 digital I/O pins and 6 analog input pins, use a 12 V, 7 Ah battery, have motor speed dependent on battery power, use low-cost components, and provide an adjustable cutting-height range of approximately 20–50 mm.
