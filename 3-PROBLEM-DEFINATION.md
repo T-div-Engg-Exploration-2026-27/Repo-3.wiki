@@ -35,9 +35,13 @@
 
 
 
+## BASIC SURVEY AND REQUIREMENTS
 
+Basic Survey:
+A basic survey was conducted to understand the requirements of users for grass-cutting equipment and to study existing grass-cutting solutions. The main requirements identified were:
 
-
+Requirement:
+the proposed automatic grass cutter should provide automatic grass cutting, easy movement, obstacle detection, simple operation, rechargeable power, adjustable cutting height, portability, affordability and safe operation.
 
 
 ## IDENTIFYING CLIENTS OBJECTIVES
