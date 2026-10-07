@@ -1,5 +1,7 @@
 # NEED STATEMENT 
 
+There is a need for an affordable and easy-to-operate automatic grass cutter that reduces manual effort, cuts grass automatically, moves on its own, and detects obstacles for safer operation.
+
 ## QUESTION AND ANSWER
 
 
