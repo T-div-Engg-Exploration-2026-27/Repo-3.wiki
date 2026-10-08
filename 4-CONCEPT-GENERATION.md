@@ -31,8 +31,7 @@
 
 ## MORPHOLOGICAL CHART 
 
-
-
+<img width="640" height="332" alt="WhatsApp Image 2026-10-08 at 23 59 50" src="https://github.com/user-attachments/assets/9e726a24-d0ac-4941-b95f-041df92acae0" />
 
 
 
