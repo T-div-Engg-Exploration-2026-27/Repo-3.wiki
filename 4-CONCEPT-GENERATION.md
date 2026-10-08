@@ -1,6 +1,6 @@
 ## ESTABLISHING FUNCTIONS
 
-|functions from user perspective | functions from designer perspective |
+|Functions from user perspective | Functions from designer perspective |
 |--------------------------------|-------------------------------------|
 |Easy to start and stop |	Motor driven mechanism for cutting small grass |
 |grass collection       |  Design a two or four wheel driven system for movement|
@@ -27,6 +27,9 @@
 |4.| Control system| <img width="320" height="236" alt="WhatsApp Image 2026-09-28 at 22 32 21" src="https://github.com/user-attachments/assets/f53570cd-c708-4911-9522-004e606d6e17" /> Arduino  UNO | <img width="320" height="320" alt="WhatsApp Image 2026-09-28 at 22 32 27" src="https://github.com/user-attachments/assets/5ea08e54-f248-414c-973c-dfe1a2f82f4a" />. ESP32|  <img width="320" height="213" alt="WhatsApp Image 2026-09-28 at 22 32 33" src="https://github.com/user-attachments/assets/0197b94d-0ee2-443d-9dd7-86143a7213b1" /> Raspberry pi |  <img width="320" height="142" alt="WhatsApp Image 2026-09-28 at 22 35 37" src="https://github.com/user-attachments/assets/f6fcb011-3d16-4088-8d2d-d69d23e0ef68" /> | 
 |5.| Power Supply | <img width="217" height="320" alt="WhatsApp Image 2026-09-28 at 22 36 20" src="https://github.com/user-attachments/assets/7e962076-9d7b-41c7-ab2e-aaa11e1b644e" /> Rechargeable battery |<img width="217" height="320" alt="WhatsApp Image 2026-09-28 at 22 37 18" src="https://github.com/user-attachments/assets/07450993-9e24-4e01-9834-87c0f0b9b9ad" /> li on battery|<img width="320" height="239" alt="WhatsApp Image 2026-09-28 at 22 38 07" src="https://github.com/user-attachments/assets/5b640c06-3563-4d40-b3ec-110591afd953" /> Ni mh battery |<img width="229" height="320" alt="WhatsApp Image 2026-09-28 at 22 39 16" src="https://github.com/user-attachments/assets/19d60358-e6f7-4bfe-a7f2-db752185e80f" /> Lead acid battery | 
 |6.| Cutting height adjustment | <img width="214" height="320" alt="WhatsApp Image 2026-09-28 at 22 40 25" src="https://github.com/user-attachments/assets/636c00cb-3c41-47ef-b488-938758ae5da2" /> Manual adjustment | <img width="320" height="182" alt="WhatsApp Image 2026-09-28 at 22 41 39" src="https://github.com/user-attachments/assets/70f330ae-b99f-4889-8ce3-75a390308a3b" /> Sliding mechanism|  <img width="320" height="180" alt="WhatsApp Image 2026-09-28 at 22 44 21" src="https://github.com/user-attachments/assets/22ee574d-0326-4e86-aff2-55b5670f3ecb" /> Screw setting mechanism| 
+
+
+## MORPHOLOGICAL CHART 
 
 
 
