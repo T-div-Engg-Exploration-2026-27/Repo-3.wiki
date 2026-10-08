@@ -34,6 +34,15 @@
 <img width="640" height="332" alt="WhatsApp Image 2026-10-08 at 23 59 50" src="https://github.com/user-attachments/assets/9e726a24-d0ac-4941-b95f-041df92acae0" />
 
 
+## GENERATED CONCEPTS 
 
-
-
+|Sub functions |Concept 1 | Concept 2 | Concept 3| Concept 4| Concept 5|
+|--------------|----------|-----------|----------|----------|----------|
+|Grass cutter blades|Rotatory blade | Nylon blade | circular saw | Disc blade | s type |
+|Rotating mechanism | DC motor| DC motor| stepper | DC motor| DC/ servo|
+|Obstacle detection| Ultrasonic sensor| Ultrasonic sensor|Ultrasonic sensor| LIDAR sensor|Ultrasonic sensor|
+|Control system| ESP32| ESP32|ESP32| ESP32|ESP32| 
+|Battery used| Rechargeable | Rechargeable| Ni mh battery| Rechargeable| Rechargeable|
+|Height adjustment of cutter | Manual adjustment | Manual adjustment| Screw setting | Screw setting | Fixed|  
+|Grass collection| Hallow semi| optional|optional|-|-|
+|Transportation|Wheel |Wheel|Wheel|Wheel |Wheel|
