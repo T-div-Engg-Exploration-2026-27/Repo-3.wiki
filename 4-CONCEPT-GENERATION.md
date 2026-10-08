@@ -46,3 +46,26 @@
 |Height adjustment of cutter | Manual adjustment | Manual adjustment| Screw setting | Screw setting | Fixed|  
 |Grass collection| Hallow semi| optional|optional|-|-|
 |Transportation|Wheel |Wheel|Wheel|Wheel |Wheel|
+
+
+## DESIGN 1:
+
+<img width="800" height="418" alt="WhatsApp Image 2026-10-08 at 23 13 49" src="https://github.com/user-attachments/assets/f4c1adc2-35e0-4208-bfaf-36553a9e8fca" />
+
+
+## DESIGN 2:
+
+<img width="800" height="555" alt="WhatsApp Image 2026-10-09 at 01 38 23" src="https://github.com/user-attachments/assets/44c274f1-b5ad-4698-a237-353ca01ea320" />
+
+
+## DESIGN 3 : 
+
+<img width="800" height="513" alt="WhatsApp Image 2026-10-08 at 19 36 31" src="https://github.com/user-attachments/assets/04d8e6d4-0b3c-4630-8bc3-7d710ad1a569" />
+
+
+
+## DESIGN 4:
+
+<img width="800" height="600" alt="WhatsApp Image 2026-10-09 at 01 41 26" src="https://github.com/user-attachments/assets/541e5998-d831-453f-92eb-5a7d7bd744be" />
+
+
