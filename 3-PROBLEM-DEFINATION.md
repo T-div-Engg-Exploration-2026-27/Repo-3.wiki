@@ -59,6 +59,9 @@ the proposed automatic grass cutter should provide automatic grass cutting, easy
 9. Provide adjustable cutting height according to the grass condition.
 10. Make the grass cutter affordable and easy to maintain.
 11. Provide a safe and durable cutting system
+12. The system should use low-cost and easily available components
+13. The cutting mechanism must be securely mounted and protected for safe operation.
+14. The frame should be strong enough to support the motors, battery and cutting mechanism.
 
 
 ## PROBLEM DEFINITION VERSION 1.1
@@ -73,9 +76,6 @@ To design and develop an automatic grass-cutting machine that reduces human inte
 5. The grass cutter should remain lightweight, approximately 2–3 kg.
 6. Motor speed depends on the available battery power.
 7. The system should operate for approximately 2–3 years with proper use and maintenance.
-8. The system should use low-cost and easily available components
-9. The cutting mechanism must be securely mounted and protected for safe operation.
-10. The frame should be strong enough to support the motors, battery and cutting mechanism.
 
 
 ## PROBLEM DEFINITION VERSION 1.2
