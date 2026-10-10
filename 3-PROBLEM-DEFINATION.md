@@ -15,22 +15,22 @@ There is a need for an affordable and easy-to-operate automatic grass cutter tha
 |How will it start and stop?|Using a manual ON/OFF switch|-|yes|-|
 |Will it be portable?|It will be designed for easy transportation.|yes|-|-|
 |what will be the weight of the machine?|It should not exceed 3 kg.|-|-|yes|
-|How will it be made durable?|By using suitable shock-resistant mounting or materials.|-|yes|-|
-|How will the components be protected from shocks?|By using suitable shock-resistant mounting or materials.|
-|What is the expected warranty period? ?|it would be around 2-3 years|
-|how will obstacles be detected?|Using sensors.|
-|What is the obstacle detection range?|Approximately 20–25 cm.|
-|what is the function of the microcontroller?|To process inputs and control the motors.|
-|what will be the power supply ?|A 12 V, 7 Ah rechargeable battery.|
-|How will the machine move?|Battery-powered motors will drive the wheels.|
-|What determines the speed?|Motor characteristics, controller settings, gearing and power supply.|
-|Will it be economically feasible?|Yes, the design will aim to remain within the budget.|
-|How will it be economically feasible?|By using low-cost components and reducing maintenance requirements.|
-||What is the grass-cutting width per pass?|
-|How long should it operate on a full charge?|more than 1 hour
-|How long should it take to recharge?|no more than 2 hours|
-|What should be the maximum dimensions?|it will be around 1.5 cubic feet|
-|Where will the cut grass be collected?|In a removable container, if included in the final design.|
+|How will it be made durable?| by using durable components and proper assembly|yes|-|-|
+|How will the components be protected from shocks?|By using suitable shock-resistant mounting or materials.|-|yes|-|
+|What is the expected warranty period? ?|it would be around 2-3 years|-|-|yes|
+|how will obstacles be detected?|Using sensors.|-|yes|-|
+|What is the obstacle detection range?|Approximately 20–25 cm.|-|-|yes|
+|what is the function of the microcontroller?|To process inputs and control the motors.|-|yes|-|
+|what will be the power supply ?|A 12 V, 7 Ah rechargeable battery.|-|-|yes|
+|How will the machine move?|Battery-powered motors will drive the wheels.|-|yes|-|
+|What determines the speed?|Motor characteristics, controller settings, gearing and power supply.|yes|-|-|
+|Will it be economically feasible?|Yes, the design will aim to remain within the budget.|yes|-|-|
+|How will it be economically feasible?|By using low-cost components and reducing maintenance requirements.|yes|-|-|
+|What is the grass-cutting width per pass?|
+|How long should it operate on a full charge?|more than 1 hour|-|-|yes|
+|How long should it take to recharge?|no more than 2 hours|-|-|yes|
+|What should be the maximum dimensions?|it will be around 1.5 cubic feet|-|-|yes|
+|Where will the cut grass be collected?|In a removable container, if included in the final design.|-|yes|-|
 
 
 
