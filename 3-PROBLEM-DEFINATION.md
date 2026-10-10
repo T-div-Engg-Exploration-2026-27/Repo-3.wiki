@@ -7,33 +7,33 @@ There is a need for an affordable and easy-to-operate automatic grass cutter tha
 
 |**Questions**|**Answers**|**Objective**|**Function**|**Constraint**|
 |-------------|-----------|-------------|------------|--------------|
-|What is the purpose of the machine ?|To automatically cut the grass and reduce manual effort |yes |yes |-|
-|what will be the estimated budget ?| affordable under 5000 rupees|-|-|yes |
-|how will it cut the grass ?| with the help of cutting mechanism present|-|yes|-|
-|will it be kids safe ?|yes it will be safely mounted|-|-|yes|
-|make the operation easy.|yes the machine will be easy to operate|yes |-|-|
-|how will it operate ?|it will start and operate automatically|-|yes|-|
-|how will it start and off ?| it will have a manual switch |-|-|yes|
-|will it be portable ?|yes it will be made portable |yes|-|-|
-|will it be able to support components ?|yes it will be made to support other components |-|yes |-|
-|what will be the weight of the machine?| it will be nearly 2-3 kgs |-|-|yes|
-|what will you implement to make it durable?|by using a high quality fitted machine |yes |-|-|
-|what will you implement to make it support components ?|by using a shock resistance material |yes |-|-|
-|time duration of warranty ?|2-3 year max|-|-|yes|
-|what microcontroller will be used ?|esp32 or arduino uno |-|-|yes |
-|how will obstacles be detected?|by using HCSR04 ultrasonic sensor |-|-|yes|
-|what is its range ?| its range is limited to 20-25cm |-|-|yes|
-|what is the function of the microcontroller?|it will process the inputs and control motors|-|yes |-|
-|drawback of using arduino UNO ?| low current outputs about 20mA hence additional motor will be added |-|-|yes |
-|will it be solar controlled ?|we could implement that to provide power and supply it to components|yes | yes |-|
-|what will be the power supply ?| a rechargeable battery with capacity 12v 7ah |-|-|yes|
-|how will it move ?| drive wheels through an L298N motor controller |-|yes|
-|what is function of L298N motor ?|drive wheels forward and change direction|-|yes |-|
-|on what will the speed depend on ?| speed will depend on battery power| yes |-|-|
-|will it enable automatic movement ?| yes it will enable automatic movement|yes|-|-|
-|will it be economically feasible ?|yes we will keep it economical |yes |-|-|
-|how will it be economically feasible ?| we will use make it low maintenance and use low cost components| -|yes|yes |
-|where will it collect grass ?| it will collect grass in a removable container |-|yes|-|
+|Will it start automatically?|It will be semi-automatic|yes|-|-|
+|What is the estimated budget?|Affordable, within ₹5,000.|-|yes|-|
+|How will it cut the grass?|Using a suitable cutting mechanism.|yes|-|-|
+|Will it be safe to operate?|The cutting mechanism will have suitable safety protection.|yes|-|-|
+|will the operation be made easy?|The machine will be easy to operate.|yes|-|-|
+|How will it start and stop?|Using a manual ON/OFF switch|
+|Will it be portable?|It will be designed for easy transportation.|
+|what will be the weight of the machine?|It should not exceed 3 kg.|
+|How will it be made durable?|By using suitable shock-resistant mounting or materials.|
+|How will the components be protected from shocks?|By using suitable shock-resistant mounting or materials.|
+|What is the expected warranty period? ?|it would be around 2-3 years|
+|how will obstacles be detected?|Using sensors.|
+|What is the obstacle detection range?|Approximately 20–25 cm.|
+|what is the function of the microcontroller?|To process inputs and control the motors.|
+|what will be the power supply ?|A 12 V, 7 Ah rechargeable battery.|
+|How will the machine move?|Battery-powered motors will drive the wheels.|
+|What determines the speed?|Motor characteristics, controller settings, gearing and power supply.|
+|Will it be economically feasible?|Yes, the design will aim to remain within the budget.|
+|How will it be economically feasible?|By using low-cost components and reducing maintenance requirements.|
+||What is the grass-cutting width per pass?|
+|How long should it operate on a full charge?|more than 1 hour
+|How long should it take to recharge?|no more than 2 hours|
+|What should be the maximum dimensions?|it will be around 1.5 cubic feet|
+|Where will the cut grass be collected?|In a removable container, if included in the final design.|
+
+
+
 
 
 
