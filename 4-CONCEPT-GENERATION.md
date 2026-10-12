@@ -31,12 +31,12 @@ list of all identified functions
 <img width="800" height="533" alt="functional clustering " src="https://github.com/user-attachments/assets/c796b2a3-5203-4b56-ab6d-028232330dd6" />
 
 
+## Sub systems identified
 
-
-
-
-
-
+1. Grass Cutting Unit
+2. Movement and Power Unit
+3. Control and Indication Unit
+4. Protection Unit (Casing)
 
 
 ## ESTABLISHING MEANS - MORPHOLOGICAL CHART 
@@ -56,16 +56,16 @@ Li-Po Battery|
 
 ## GENERATED CONCEPTS 
 
-|Sub functions |Concept 1 | Concept 3| Concept 4| Concept 5|
-|--------------|----------|----------|----------|----------|
-|Grass cutter blades|Rotatory blade | circular saw | Disc blade | s type |
-|Rotating mechanism | DC motor| stepper | DC motor| DC/ servo|
+|Sub functions |Concept 1 | Concept 2| Concept 3| Concept 4|Concept 5|
+|--------------|----------|----------|----------|----------|---------|
+|Grass cutter blades|Rotatory blade | circular saw | Disc blade | s type |Nylon blade|
+|Rotating mechanism | DC motor| stepper | DC motor| DC/ servo|geared DC motor|IR sensor|
 |Obstacle detection| Ultrasonic sensor|Ultrasonic sensor| LIDAR sensor|Ultrasonic sensor|
-|Control system| ESP32| ESP32| ESP32|ESP32| 
-|Battery used| Rechargeable | Ni mh battery| Rechargeable| Rechargeable|
-|Height adjustment of cutter | Manual adjustment | Screw setting | Screw setting | Fixed|  
-|Grass collection| Hallow semi| -|optional|-|-|
-|Transportation|Wheel |Wheel|Wheel |Wheel|
+|Control system| ESP32| ESP32| ESP32|ESP32| ESP32|
+|Battery used| Rechargeable | Ni mh battery| Rechargeable| Rechargeable|Li-ion battery|
+|Height adjustment of cutter | Manual adjustment | Screw setting | Screw setting | Fixed|Manual adjustment |
+|Grass collection| Hallow semi| -|optional|-|-|-|
+|Transportation|Wheel |Wheel|Wheel |Wheel|Wheel|
 
 
 ## DESIGN 1:
