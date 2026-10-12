@@ -1,23 +1,37 @@
 ## ESTABLISHING FUNCTIONS
 
-|Functions from user perspective | Functions from designer perspective |
-|--------------------------------|-------------------------------------|
-|Easy to start and stop |	Motor driven mechanism for cutting small grass |
-|grass collection       |  Design a two or four wheel driven system for movement|
-|obstacle safety|Program microcontroller (ESP32) FOR forward , backward, right , left directions	|
-|low maintenance|Lightweight and compact frame so that it will be easy for small lawn area|
-|blade safety|Design prototype so that battery , motors, sensors, and blade assembly so it will be easy to removed for maintaince 	|
-||Rechargable battery system |
-||Use an ultrasonic sensor to detect obstacles|
-||Use switch or indicators for user operation|
-||Use microcontroller to contol motor speed|
-||Shears grass cleanly to a specified, uniform height|
-||Enables users to set schedules	|
-||Adjust cutting height|
-||Define zones and veiw diagnostics|
+list of all identified functions 
+
+|sl.No.| Functions | 
+|1|Detect grass in the cutting area|
+|2|Detect obstacles|
+|3|Move the grass cutter|
+|4|Cut the grass|
+|5|Control motor speed|
+|6|Adjust cutting height|
+|7|Collect cut grass|
+|8|Stop the grass cutter when an obstacle is detected|
+|9|Change direction to avoid obstacles|
+|10|Start the grass cutter|
+|11|Stop the grass cutter|
+|12|Supply power to the motors and controller|
+|13|Indicate the operating status|
+|14|Release collected grass from the container|
 
 
-## FUNCTION TREE
+## Function tree 
+
+
+
+
+
+
+
+
+
+
+
+## ESTABLISHING MEANS - MORPHOLOGICAL CHART 
 
 |serial no| sub functions |means 1 |means 2 |means 3 |means 4 |
 |---------|--------------|--------|--------|--------|--------|
