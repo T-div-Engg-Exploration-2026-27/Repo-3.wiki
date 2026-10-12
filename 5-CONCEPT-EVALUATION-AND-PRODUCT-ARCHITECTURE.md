@@ -36,3 +36,9 @@
 | **4**| PORTABILITY| -5| NOT THAT EASY TO PORT|
 | |USE OF STANDARD PARTS| 6|ALL PARTS ARE AVAILABLE |
 | |COST| 6|UNDER 5000| 
+
+
+
+
+## FUNCTIONAL CLUSTERING
+<img width="800" height="533" alt="functional clustering " src="https://github.com/user-attachments/assets/c796b2a3-5203-4b56-ab6d-028232330dd6" />
