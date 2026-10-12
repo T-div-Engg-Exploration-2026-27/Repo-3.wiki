@@ -89,4 +89,9 @@ Li-Po Battery|
 <img width="800" height="513" alt="WhatsApp Image 2026-10-09 at 1 45 42 PM" src="https://github.com/user-attachments/assets/6dfb7d9b-ab09-41c3-9fdb-066430554379" />
 
 
+## DESIGN 5:
+
+
+<img width="800" height="513" alt="WhatsApp Image 2026-10-12 at 21 47 12" src="https://github.com/user-attachments/assets/38c9af56-1fe4-45f5-a6c9-6394e12fe7ab" />
+
 
