@@ -26,10 +26,6 @@ list of all identified functions
 <img width="800" height="533" alt="function tree" src="https://github.com/user-attachments/assets/0f2b9943-8400-4b56-afd2-b97e731e6e3b" />
 
 
-## Functional clustering
-
-<img width="800" height="533" alt="functional clustering " src="https://github.com/user-attachments/assets/c796b2a3-5203-4b56-ab6d-028232330dd6" />
-
 
 ## Sub systems identified
 
