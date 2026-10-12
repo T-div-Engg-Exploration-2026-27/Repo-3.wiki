@@ -3,6 +3,7 @@
 list of all identified functions 
 
 |sl.No.| Functions | 
+|------|-----------|
 |1|Detect grass in the cutting area|
 |2|Detect obstacles|
 |3|Move the grass cutter|
