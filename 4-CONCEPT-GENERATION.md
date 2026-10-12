@@ -44,9 +44,6 @@ list of all identified functions
 |6.| Cutting height adjustment | <img width="214" height="320" alt="WhatsApp Image 2026-09-28 at 22 40 25" src="https://github.com/user-attachments/assets/636c00cb-3c41-47ef-b488-938758ae5da2" /> Manual adjustment | <img width="320" height="182" alt="WhatsApp Image 2026-09-28 at 22 41 39" src="https://github.com/user-attachments/assets/70f330ae-b99f-4889-8ce3-75a390308a3b" /> Sliding mechanism|  <img width="320" height="180" alt="WhatsApp Image 2026-09-28 at 22 44 21" src="https://github.com/user-attachments/assets/22ee574d-0326-4e86-aff2-55b5670f3ecb" /> Screw setting mechanism| 
 
 
-## MORPHOLOGICAL CHART 
-
-<img width="640" height="332" alt="WhatsApp Image 2026-10-08 at 23 59 50" src="https://github.com/user-attachments/assets/9e726a24-d0ac-4941-b95f-041df92acae0" />
 
 
 ## GENERATED CONCEPTS 
