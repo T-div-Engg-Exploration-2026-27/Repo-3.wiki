@@ -23,12 +23,7 @@ list of all identified functions
 ## Function tree 
 
 
-
-
-
-
-
-
+<img width="800" height="533" alt="function tree" src="https://github.com/user-attachments/assets/0f2b9943-8400-4b56-afd2-b97e731e6e3b" />
 
 
 
