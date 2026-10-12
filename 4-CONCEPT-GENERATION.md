@@ -91,7 +91,6 @@ Li-Po Battery|
 
 ## DESIGN 5:
 
-
-<img width="800" height="513" alt="WhatsApp Image 2026-10-12 at 21 47 12" src="https://github.com/user-attachments/assets/38c9af56-1fe4-45f5-a6c9-6394e12fe7ab" />
+<img width="800" height="513" alt="WhatsApp Image 2026-10-12 at 21 58 07" src="https://github.com/user-attachments/assets/69a138f3-218a-4f15-9ba3-e5fdd0608e86" />
 
 
