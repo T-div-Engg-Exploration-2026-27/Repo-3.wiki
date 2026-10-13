@@ -27,13 +27,6 @@ list of all identified functions
 
 
 
-## Sub systems identified
-
-1. Grass Cutting Unit
-2. Movement and Power Unit
-3. Control and Indication Unit
-4. Protection Unit (Casing)
-
 
 ## ESTABLISHING MEANS - MORPHOLOGICAL CHART 
 
