@@ -39,7 +39,7 @@
 | |SAFETY|-9|No safety like protection used in the prototype might be risky|
 | | EASE OF USE|7|easy|
 |5| PORTABILITY|5|easy to portable as it is a very small prototype|
-| |USE OF STANDARD PARTS|all parts are available |
+| |USE OF STANDARD PARTS| 6|all parts are available |
 | |COST|6|under 5000|
 
 
