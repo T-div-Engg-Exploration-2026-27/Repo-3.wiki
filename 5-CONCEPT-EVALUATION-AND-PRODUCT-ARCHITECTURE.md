@@ -43,6 +43,12 @@
 | |COST|6|under 5000|
 
 
+## SELECTED DESIGN 
+
+<img width="800" height="513" alt="WhatsApp Image 2026-10-08 at 19 36 31" src="https://github.com/user-attachments/assets/04d8e6d4-0b3c-4630-8bc3-7d710ad1a569" />
+
+
+
 ## FUNCTIONAL CLUSTERING
 <img width="800" height="533" alt="functional clustering " src="https://github.com/user-attachments/assets/c796b2a3-5203-4b56-ab6d-028232330dd6" />
 
