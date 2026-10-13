@@ -26,7 +26,6 @@ There is a need for an affordable and easy-to-operate automatic grass cutter tha
 |What determines the speed?|Motor characteristics, controller settings, gearing and power supply.|yes|-|-|
 |Will it be economically feasible?|Yes, the design will aim to remain within the budget.|yes|-|-|
 |How will it be economically feasible?|By using low-cost components and reducing maintenance requirements.|yes|-|-|
-|What is the grass-cutting width per pass?|
 |How long should it operate on a full charge?|more than 1 hour|-|-|yes|
 |How long should it take to recharge?|no more than 2 hours|-|-|yes|
 |What should be the maximum dimensions?|it will be around 1.5 cubic feet|-|-|yes|
