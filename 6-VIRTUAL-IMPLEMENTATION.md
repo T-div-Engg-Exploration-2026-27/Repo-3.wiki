@@ -47,6 +47,7 @@
 
 # Flow Chart 
 
+<img width="450" height="676" alt="WhatsApp Image 2026-11-14 at 14 40 34" src="https://github.com/user-attachments/assets/7dbc9ef7-4917-45f9-95ed-9b85a8cdb60e" />
 
 
 
