@@ -1,14 +1,43 @@
 # 2D Sketches of all parts
 
+<img width="450" height="640" alt="WhatsApp Image 2026-11-14 at 13 38 30" src="https://github.com/user-attachments/assets/377e3a03-707e-4fd5-b917-fd606161e58d" />
 
 
+<img width="450" height="640" alt="WhatsApp Image 2026-11-14 at 13 38 01" src="https://github.com/user-attachments/assets/df1ff5cb-ec75-4cd9-9818-7ea27cd37143" />
 
+<img width="450" height="640" alt="WhatsApp Image 2026-11-14 at 13 11 43" src="https://github.com/user-attachments/assets/a46ba743-2382-466a-a8eb-b1ce66c8f5e1" />
+
+<img width="450" height="640" alt="WhatsApp Image 2026-11-14 at 13 10 58" src="https://github.com/user-attachments/assets/f839414c-eb6f-4b7c-aaf5-ba670913b994" />
 
 # 3D Modelling 
 ## 3D parts
 
 
 
+<
+<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 33" src="https://github.com/user-attachments/assets/82cb14d1-b943-4c03-a3a8-e6f604f3939c" />
+
+
+
+<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 34 (1)" src="https://github.com/user-attachments/assets/48d96b6d-ffbd-4487-8104-b1b0e5e93989" />
+
+<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 34 (2)" src="https://github.com/user-attachments/assets/cb023861-75e1-4844-82fd-159012fb06ba" />
+
+<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 34" src="https://github.com/user-attachments/assets/0ad65d09-2147-4472-bedd-595f316b3bb3" />
+
+<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 35 (1)" src="https://github.com/user-attachments/assets/0c3e7290-c49b-4fe9-9a23-79480d0c7c2a" />
+
+
+
+<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 33 (1)" src="https://github.com/user-attachments/assets/affaf8d2-b119-4a7d-a175-f36148341ebe" />
+
+<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 33 (2)" src="https://github.com/user-attachments/assets/e131303b-963b-4ae7-8033-450720349fd9" />
+
+<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 35" src="https://github.com/user-attachments/assets/f04f3543-bad0-49c8-bf51-43a120121ca6" />
+
+
+
+<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 30 (1)" src="https://github.com/user-attachments/assets/867d242a-9fa6-453b-9574-8fa0e63e5e5b" />
 
 
 
@@ -23,7 +52,8 @@
 
 # Flow Chart 
 
-<img width="706" height="800" alt="WhatsApp Image 2026-11-14 at 12 37 41" src="https://github.com/user-attachments/assets/180b51fa-75d9-4231-90e5-f54df555cb0b" />
+
+
 
 # Bill Of Materials
 
