@@ -40,11 +40,6 @@
 <img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 30 (1)" src="https://github.com/user-attachments/assets/867d242a-9fa6-453b-9574-8fa0e63e5e5b" />
 
 
-
-## 3D assemblies
-
-
-
 # circuit diagram 
 
 <img width="740" height="676" alt="WhatsApp Image 2026-11-13 at 22 08 05" src="https://github.com/user-attachments/assets/e44172f6-9852-427e-b07a-e2dd9e470912" />
