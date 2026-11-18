@@ -1,17 +1,9 @@
 # 2D Sketches of all parts
 
-<img width="450" height="640" alt="WhatsApp Image 2026-11-14 at 13 38 30" src="https://github.com/user-attachments/assets/377e3a03-707e-4fd5-b917-fd606161e58d" />
+<img width="640" height="425" alt="WhatsApp Image 2026-11-18 at 08 54 10" src="https://github.com/user-attachments/assets/57f5d43e-aa55-4444-a5e9-396c3f1f85b1" />
 
 
-<img width="450" height="640" alt="WhatsApp Image 2026-11-14 at 13 38 01" src="https://github.com/user-attachments/assets/df1ff5cb-ec75-4cd9-9818-7ea27cd37143" />
-
-
-
-<img width="450" height="640" alt="WhatsApp Image 2026-11-14 at 14 46 57" src="https://github.com/user-attachments/assets/c5e915ba-fa89-432b-84f7-42670a04b811" />
-
-
-<img width="450" height="640" alt="WhatsApp Image 2026-11-14 at 14 47 10" src="https://github.com/user-attachments/assets/e830c582-ce08-4233-a68c-097d6ab07607" />
-
+<img width="640" height="454" alt="WhatsApp Image 2026-11-18 at 08 54 20" src="https://github.com/user-attachments/assets/923ae536-0718-48f7-8f56-b03b8b00dc74" />
 
 
 <img width="450" height="640" alt="WhatsApp Image 2026-11-14 at 13 11 43" src="https://github.com/user-attachments/assets/a46ba743-2382-466a-a8eb-b1ce66c8f5e1" />
@@ -51,12 +43,10 @@
 
 # circuit diagram 
 
-<img width="740" height="676" alt="WhatsApp Image 2026-11-13 at 22 08 05" src="https://github.com/user-attachments/assets/e44172f6-9852-427e-b07a-e2dd9e470912" />
-
-
+ 
 # Flow Chart 
 
-<img width="450" height="676" alt="WhatsApp Image 2026-11-14 at 14 40 34" src="https://github.com/user-attachments/assets/7dbc9ef7-4917-45f9-95ed-9b85a8cdb60e" />
+<img width="428" height="800" alt="WhatsApp Image 2026-11-17 at 22 45 08" src="https://github.com/user-attachments/assets/359805b9-623a-4f52-a751-7df4da06a97e" />
 
 
 
@@ -68,7 +58,7 @@
 |-----|---------|--------------|---|
 |1|ESP32|3.3 V logic, dual-core processor, Wi-Fi and Bluetooth|1|
 |2|HC-SR04|5 V operating voltage, 2–400 cm range|1|
-|3|Servo Motor|4.8–6 V, positional control|2|
+|3|Servo Motor|4.8–6 V, positional control|4|
 |4|DC Motor|12 V DC, speed and torque as required|1|
 |5|Motor Driver Module|Compatible with 12 V motor and its current rating|1|
 |6|Breadboard|Solderless, 400/830-point type|1|
