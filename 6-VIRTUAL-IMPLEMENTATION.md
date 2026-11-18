@@ -19,30 +19,32 @@
 
 
 
-<
-<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 33" src="https://github.com/user-attachments/assets/82cb14d1-b943-4c03-a3a8-e6f604f3939c" />
-
+<img width="600" height="450" alt="WhatsApp Image 2026-11-18 at 15 39 23 (1)" src="https://github.com/user-attachments/assets/ed69c5ca-535a-4b4f-9481-a7000d5f41ad" />
 
 
 <img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 34 (1)" src="https://github.com/user-attachments/assets/48d96b6d-ffbd-4487-8104-b1b0e5e93989" />
 
-<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 34 (2)" src="https://github.com/user-attachments/assets/cb023861-75e1-4844-82fd-159012fb06ba" />
+
+<img width="600" height="450" alt="WhatsApp Image 2026-11-18 at 15 40 16" src="https://github.com/user-attachments/assets/8a3486c2-d756-4d6d-910d-cd9034cfec96" />
+
 
 <img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 34" src="https://github.com/user-attachments/assets/0ad65d09-2147-4472-bedd-595f316b3bb3" />
 
-<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 35 (1)" src="https://github.com/user-attachments/assets/0c3e7290-c49b-4fe9-9a23-79480d0c7c2a" />
-
-
-
-<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 33 (1)" src="https://github.com/user-attachments/assets/affaf8d2-b119-4a7d-a175-f36148341ebe" />
-
-<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 33 (2)" src="https://github.com/user-attachments/assets/e131303b-963b-4ae7-8033-450720349fd9" />
 
 <img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 35" src="https://github.com/user-attachments/assets/f04f3543-bad0-49c8-bf51-43a120121ca6" />
 
 
+<img width="600" height="450" alt="WhatsApp Image 2026-11-18 at 15 39 24" src="https://github.com/user-attachments/assets/c4d07f74-97a7-49d5-84eb-fee36b2d7513" />
 
-<img width="600" height="450" alt="WhatsApp Image 2026-11-14 at 13 46 30 (1)" src="https://github.com/user-attachments/assets/867d242a-9fa6-453b-9574-8fa0e63e5e5b" />
+
+<img width="600" height="450" alt="WhatsApp Image 2026-11-18 at 15 39 23" src="https://github.com/user-attachments/assets/7119d8e4-22d5-486a-b012-be15120a1217" />
+
+
+<img width="600" height="450" alt="WhatsApp Image 2026-11-18 at 15 39 22" src="https://github.com/user-attachments/assets/742b2720-51de-452b-9947-fcada60ab73b" />
+
+
+
+
 
 
 # circuit diagram 
