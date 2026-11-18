@@ -49,7 +49,10 @@
 
 # circuit diagram 
 
-<img width="640" height="360" alt="WhatsApp Image 2026-11-17 at 22 26 59" src="https://github.com/user-attachments/assets/3af39dc9-da7d-4c0d-a12f-5debbb575a65" />
+<img width="640" height="640" alt="WhatsApp Image 2026-11-18 at 15 41 37" src="https://github.com/user-attachments/assets/3384e247-9b4e-4575-a246-6120124326cf" />
+
+
+
 
  
 # Flow Chart 
