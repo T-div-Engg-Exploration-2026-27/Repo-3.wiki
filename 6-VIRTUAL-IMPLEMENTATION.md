@@ -49,7 +49,7 @@
 
 # circuit diagram 
 
-<img width="640" height="640" alt="WhatsApp Image 2026-11-18 at 15 41 37" src="https://github.com/user-attachments/assets/3384e247-9b4e-4575-a246-6120124326cf" />
+<img width="800" height="640" alt="WhatsApp Image 2026-11-18 at 15 41 37" src="https://github.com/user-attachments/assets/3384e247-9b4e-4575-a246-6120124326cf" />
 
 
 
