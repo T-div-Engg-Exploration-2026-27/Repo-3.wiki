@@ -3,10 +3,14 @@
 <img width="640" height="425" alt="WhatsApp Image 2026-11-18 at 08 54 10" src="https://github.com/user-attachments/assets/57f5d43e-aa55-4444-a5e9-396c3f1f85b1" />
 
 
+
 <img width="640" height="454" alt="WhatsApp Image 2026-11-18 at 08 54 20" src="https://github.com/user-attachments/assets/923ae536-0718-48f7-8f56-b03b8b00dc74" />
 
 
+
 <img width="450" height="640" alt="WhatsApp Image 2026-11-14 at 13 11 43" src="https://github.com/user-attachments/assets/a46ba743-2382-466a-a8eb-b1ce66c8f5e1" />
+
+
 
 <img width="450" height="640" alt="WhatsApp Image 2026-11-14 at 13 10 58" src="https://github.com/user-attachments/assets/f839414c-eb6f-4b7c-aaf5-ba670913b994" />
 
@@ -47,8 +51,9 @@
 
  
 # Flow Chart 
+  
+<img width="640" height="640" alt="Screenshot 2026-11-18 at 2 35 45 PM jpeg" src="https://github.com/user-attachments/assets/3dac2fee-9ffc-427b-afb3-0d227e85d50f" />
 
-<img width="428" height="800" alt="WhatsApp Image 2026-11-17 at 22 45 08" src="https://github.com/user-attachments/assets/359805b9-623a-4f52-a751-7df4da06a97e" />
 
 
 
